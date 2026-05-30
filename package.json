@@ -1,0 +1,17 @@
+{
+  "name": "photo-triage",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview"
+  },
+  "dependencies": {
+    "@nuxtjs/tailwindcss": "^6.14.0",
+    "nuxt": "^4.4.6",
+    "sharp": "^0.34.5",
+    "sweetalert2": "^11.26.25",
+    "vue": "^3.5.0"
+  }
+}
